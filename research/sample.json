@@ -1,0 +1,47 @@
+[
+  {
+    "note_id": "FN-001",
+    "store_id": "SHK-104",
+    "store_name": "Супермаркет «Донской» №104",
+    "visit_date": "2026-12-10",
+    "merch_note": "Топ-батон и ржаной хлеб выложены ровно по планограмме, фейсинги полные, ценники на месте, возвратов нет.",
+    "shelf_status": "ok",
+    "stock_signal": "normal"
+  },
+  {
+    "note_id": "FN-002",
+    "store_id": "SHK-112",
+    "store_name": "Магазин у дома «Аюта» №12",
+    "visit_date": "2026-12-10",
+    "merch_note": "На полке с батонами дыра, сдобу сдвинули в дальний угол за другие товары, продавец сказал что со вчерашнего дня не подвозили.",
+    "shelf_status": "mismatch",
+    "stock_signal": "low_or_order_gap"
+  },
+  {
+    "note_id": "FN-003",
+    "store_id": "RND-208",
+    "store_name": "Минимаркет «Степной» №8",
+    "visit_date": "2026-12-10",
+    "merch_note": "По лавашу и булочкам много остатков со вчерашней поставки, ротацию нужно проверить срочно чтобы не ушло в возврат.",
+    "shelf_status": "needs_rotation",
+    "stock_signal": "expiry_risk"
+  },
+  {
+    "note_id": "FN-004",
+    "store_id": "SHK-119",
+    "store_name": "Торговая точка «Южная» №19",
+    "visit_date": "2026-12-10",
+    "merch_note": "Новинка по промо-договорённости стоит не на торце, а в нижнем ряду; часть позиций вообще не пришла по заявке.",
+    "shelf_status": "promo_mismatch",
+    "stock_signal": "partial_delivery"
+  },
+  {
+    "note_id": "FN-005",
+    "store_id": "SHK-125",
+    "store_name": "Магазин «Центральный» №25",
+    "visit_date": "2026-12-10",
+    "merch_note": "Забежал на пару минут перед закрытием, на точке суета, по выкладке толком не посмотрел, вроде всё норм.",
+    "shelf_status": "unclear",
+    "stock_signal": "unknown"
+  }
+]
