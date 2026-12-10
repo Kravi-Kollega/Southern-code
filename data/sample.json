@@ -1,0 +1,80 @@
+[
+  {
+    "note_id": "FN-001",
+    "store_id": "SHK-104",
+    "issue_type": "none",
+    "severity": "low",
+    "extracted_facts": [
+      "Батон и ржаной хлеб выставлены по планограмме",
+      "Фейсинги полные, ценники на месте, возвратов нет"
+    ],
+    "draft_task": null,
+    "needs_human_review": false,
+    "review_reason": null
+  },
+  {
+    "note_id": "FN-002",
+    "store_id": "SHK-112",
+    "issue_type": "shelf_and_order_gap",
+    "severity": "high",
+    "extracted_facts": [
+      "Дефицит/дыра на полке с батонами",
+      "Сдоба сдвинута в дальний угол за другие товары",
+      "По словам продавца, со вчерашнего дня не было подвоза"
+    ],
+    "draft_task": {
+      "assignee_role": "supervisor_and_sales",
+      "action": "Проверить статус заказа/поставки по точке SHK-112 и восстановить выкладку/фейсинги"
+    },
+    "needs_human_review": true,
+    "review_reason": "Требуется проверка заказа/поставки и согласование действий с точкой"
+  },
+  {
+    "note_id": "FN-003",
+    "store_id": "RND-208",
+    "issue_type": "expiry_risk",
+    "severity": "high",
+    "extracted_facts": [
+      "Повышенные остатки со вчерашней поставки по лавашу и булочкам",
+      "Высокий риск возвратов при задержке проверки ротации"
+    ],
+    "draft_task": {
+      "assignee_role": "merch_or_supervisor",
+      "action": "Срочно проверить ротацию/сроки годности по лавашу и булочкам на RND-208"
+    },
+    "needs_human_review": true,
+    "review_reason": "Риск возвратов/списаний — нужна ручная сверка остатков и сроков"
+  },
+  {
+    "note_id": "FN-004",
+    "store_id": "SHK-119",
+    "issue_type": "promo_and_delivery_mismatch",
+    "severity": "medium",
+    "extracted_facts": [
+      "Промо-новинка стоит в нижнем ряду вместо торца",
+      "Часть позиций по заявке не пришла"
+    ],
+    "draft_task": {
+      "assignee_role": "sales_manager",
+      "action": "Сверить недопоставку по заявке и статус промо-договорённости по SHK-119"
+    },
+    "needs_human_review": true,
+    "review_reason": "Расхождение по заявке и промо-выкладке требует решения менеджера"
+  },
+  {
+    "note_id": "FN-005",
+    "store_id": "SHK-125",
+    "issue_type": "unclear_data",
+    "severity": "medium",
+    "extracted_facts": [
+      "Визит был коротким перед закрытием на фоне суеты в магазине",
+      "Выкладка детально не проверена, оценка носит предположительный характер"
+    ],
+    "draft_task": {
+      "assignee_role": "supervisor",
+      "action": "Поставить точку SHK-125 в план контрольной проверки при неполном отчёте"
+    },
+    "needs_human_review": true,
+    "review_reason": "Недостаточно данных: заметка неполная и требует подтверждения человеком"
+  }
+]
